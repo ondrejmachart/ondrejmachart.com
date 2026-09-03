@@ -15,6 +15,30 @@
     {
       "source": "/work-with-me",
       "destination": "/work-with-me.html"
+    },
+    {
+      "source": "/tyden-u-flashscore",
+      "destination": "/tyden-u-flashscore.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/tyden-u-flashscore",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+        }
+      ]
+    },
+    {
+      "source": "/tyden-u-flashscore.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+        }
+      ]
     }
   ]
 }
