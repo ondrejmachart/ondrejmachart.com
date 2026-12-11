@@ -177,75 +177,104 @@
         
         <h1>🧭 Little Explorer - Privacy Policy</h1>
         
-        <p class="date"><strong>Effective Date:</strong> January 2025<br>
-        <strong>Last Updated:</strong> January 2025</p>
+        <p class="date"><strong>Effective Date:</strong> December 11, 2026<br>
+        <strong>Last Updated:</strong> December 11, 2026</p>
 
         <h2>Introduction</h2>
-        <p>Little Explorer is a family-friendly mobile application designed to help parents and children discover nearby kid-friendly locations such as playgrounds, family restrooms, and child-friendly cafes. We are committed to protecting your privacy and being transparent about how our app works.</p>
-
-        <h2>Information We Collect</h2>
-        
-        <h3>Location Information</h3>
-        <ul>
-            <li><strong>What we collect:</strong> Your device's current GPS coordinates</li>
-            <li><strong>Why we collect it:</strong> To find and display nearby kid-friendly locations and provide compass directions</li>
-            <li><strong>How we use it:</strong> Location data is processed locally on your device to calculate distances and directions</li>
-            <li><strong>Storage:</strong> We do not store your location data on our servers or transmit it to third parties</li>
-        </ul>
+        <p>Little Explorer helps families find nearby playgrounds, toilets, treats and other family-friendly places. It is a one-person project by Ondřej Machart, who is responsible for the data described here. This policy explains, in plain language, what data the app uses, where it goes and how long it is kept.</p>
 
         <div class="highlight">
-            <h3>Information We Do NOT Collect</h3>
+            <h3>The Short Version</h3>
             <ul>
-                <li>We do not collect personal information such as names, email addresses, or phone numbers</li>
-                <li>We do not collect device identifiers or advertising IDs</li>
-                <li>We do not track your location history or movement patterns</li>
-                <li>We do not collect any information from children</li>
+                <li>No account, no ads, and no selling of data.</li>
+                <li>We need your location to find places near you. It is sent to the services that search for places and is not linked to you.</li>
+                <li>Our own usage statistics only keep an approximate location (rounded to about 1 km) and are deleted after 90 days.</li>
+                <li>We do not track you across other apps or websites.</li>
             </ul>
         </div>
 
-        <h2>How We Use Your Information</h2>
-        <p>Your location information is used solely to:</p>
-        <ol>
-            <li>Find nearby playgrounds, family restrooms, and child-friendly cafes</li>
-            <li>Calculate distances from your current location to these places</li>
-            <li>Provide compass directions to help you navigate</li>
-            <li>Display relevant information about nearby locations</li>
-        </ol>
+        <h2>Information We Use</h2>
 
-        <h2>Data Sharing</h2>
-        <p>We do not share, sell, rent, or trade your information with third parties. Your location data never leaves your device except for the following necessary technical purposes:</p>
-
-        <h3>Third-Party Services</h3>
+        <h3>Your Location (to find places)</h3>
         <ul>
-            <li><strong>OpenStreetMap:</strong> We query the OpenStreetMap Overpass API to find nearby locations. Only your approximate location (rounded to protect privacy) is sent in these queries, and no personal information is included.</li>
-            <li><strong>Maps Applications:</strong> When you tap "Take me there," your device opens your preferred maps app (Google Maps or Apple Maps) with the destination coordinates.</li>
+            <li><strong>What:</strong> your current GPS position while you use the app. The app does not use your location in the background.</li>
+            <li><strong>Why:</strong> to search for places near you and to show distance and direction to them.</li>
+            <li><strong>Where it goes:</strong> to Apple (MapKit) and to our server, which searches the place databases of Geoapify and Mapy.cz on your behalf.</li>
+            <li><strong>Search cache:</strong> to make the app faster for everyone, our server remembers which areas were searched (the centre of the area, the search radius and the category) together with the places found. This cache contains no identifier and is deleted after 30 days.</li>
+            <li><strong>Technical logs:</strong> our hosting provider keeps short-lived server logs for troubleshooting, which can include the search position.</li>
+        </ul>
+
+        <h3>Usage Statistics</h3>
+        <ul>
+            <li><strong>Our own statistics:</strong> which category was searched, your approximate location (rounded to about 1 km) with city and country, how many places were found and shown, rounded distances (to 100 m) and the places shown, whether the app has any purchase, and how fast and successful the search was. These records contain no identifier and are automatically deleted after 90 days.</li>
+            <li><strong>Firebase Analytics (Google):</strong> anonymous app usage events, such as opening the app or picking a category. Firebase uses a random identifier that it creates for the app installation. We do not send it your GPS position, but Google may estimate your country or region from your IP address.</li>
+            <li><strong>Firebase Crashlytics (Google):</strong> crash reports with technical details about the device and the app, so that we can fix bugs.</li>
+        </ul>
+
+        <h3>Feedback You Send Us</h3>
+        <p>If you use "Send us feedback" in the app, we receive your message together with the device model, iOS version, app version, time zone, whether location access is allowed and whether the app has a purchase. To prevent spam, the app also sends a one-way hashed device code that cannot be turned back into a device identifier. We do not receive your email address unless you write it in the message.</p>
+
+        <h3>Purchases</h3>
+        <p>Purchases are handled entirely by Apple. We never see your payment details or your Apple ID. The app only checks on your device which purchases you own.</p>
+
+        <h3>Smarter Results with AI</h3>
+        <p>To keep results family-friendly, our server sends the names of places found nearby to an AI service (OpenAI, Anthropic or Google) that picks the most suitable ones. Your location and any information about you are not sent to these services.</p>
+
+        <div class="highlight">
+            <h3>What We Do NOT Do</h3>
+            <ul>
+                <li>We do not ask for your name, email or phone number, and there are no accounts.</li>
+                <li>We do not show ads or use advertising identifiers.</li>
+                <li>We do not track you across other companies' apps or websites.</li>
+                <li>We do not sell, rent or trade any data.</li>
+                <li>We do not use your location when the app is closed.</li>
+            </ul>
+        </div>
+
+        <h2>Third-Party Services</h2>
+        <ul>
+            <li><strong>Apple MapKit:</strong> place search and the map behind the compass.</li>
+            <li><strong>Supabase:</strong> hosts our server and database.</li>
+            <li><strong>Geoapify and Mapy.cz:</strong> place databases, searched by our server around your position.</li>
+            <li><strong>OpenAI, Anthropic, Google Gemini:</strong> choose the best places from a list of place names.</li>
+            <li><strong>Google Firebase:</strong> anonymous usage statistics and crash reports.</li>
+            <li><strong>Maps apps:</strong> when you tap "Take me there", your device opens Google Maps or Apple Maps with the destination.</li>
+        </ul>
+        <p>Each of these providers processes data under its own privacy policy. Some of them may process data outside your country, including in the United States.</p>
+
+        <h2>Legal Basis (GDPR)</h2>
+        <ul>
+            <li><strong>Finding places near you:</strong> needed to provide the app you asked for (performance of a contract).</li>
+            <li><strong>Statistics, crash reports and spam protection:</strong> our legitimate interest in keeping the app working and improving it, with data reduced to the minimum.</li>
+        </ul>
+
+        <h2>How Long We Keep Data</h2>
+        <ul>
+            <li>Search cache: 30 days.</li>
+            <li>Our own usage statistics: 90 days.</li>
+            <li>Feedback messages: until we have dealt with them, and at most 2 years.</li>
+            <li>Firebase data: according to Google's retention settings for Firebase.</li>
         </ul>
 
         <h2>Children's Privacy</h2>
-        <div class="highlight">
-            <p>Little Explorer is designed for family use. We do not:</p>
-            <ul>
-                <li>Knowingly collect personal information from children under 13</li>
-                <li>Require account creation or registration</li>
-                <li>Include social features or user-generated content</li>
-                <li>Track or profile users of any age</li>
-            </ul>
-        </div>
+        <p>Little Explorer is made for parents to use with their children. We do not knowingly collect personal information from children, there are no accounts, no chat and no user profiles.</p>
 
         <h2>Your Rights and Choices</h2>
-        <p>You have full control over location access:</p>
         <ul>
-            <li><strong>Disable Location:</strong> You can disable location access through your device settings at any time</li>
-            <li><strong>App Functionality:</strong> The app requires location access to function properly - without it, the app cannot find nearby locations</li>
-            <li><strong>Data Deletion:</strong> Since we don't store your data, there's nothing to delete from our servers</li>
+            <li><strong>Location:</strong> you can turn off location access in iOS Settings at any time. The app needs it to find places.</li>
+            <li><strong>Access and deletion:</strong> our statistics and the search cache contain no identifier, so we cannot link them to you. If you sent us feedback and want it deleted, write to us and tell us roughly when you sent it.</li>
+            <li><strong>Complaints:</strong> you can also contact your local data protection authority.</li>
         </ul>
 
         <h2>Data Security</h2>
         <ul>
-            <li>All location processing happens locally on your device</li>
-            <li>We use HTTPS encryption for all network communications</li>
-            <li>We implement appropriate security measures to protect against unauthorized access</li>
+            <li>All network communication uses HTTPS encryption.</li>
+            <li>API keys are kept on our server, not in the app.</li>
+            <li>Access to the database is restricted to the server.</li>
         </ul>
+
+        <h2>Changes to This Policy</h2>
+        <p>If we change how the app uses data, we will update this page and the date at the top.</p>
 
         <h2>Contact Information</h2>
         <p>If you have questions about this privacy policy or our privacy practices, please contact us at:</p>
@@ -254,17 +283,9 @@
             <li><strong>App Support:</strong> Through the App Store</li>
         </ul>
 
-        <h2>Legal Compliance</h2>
-        <p>This policy complies with:</p>
-        <ul>
-            <li>Apple App Store Guidelines</li>
-            <li>General Data Protection Regulation (GDPR)</li>
-            <li>California Consumer Privacy Act (CCPA)</li>
-            <li>Children's Online Privacy Protection Act (COPPA)</li>
-        </ul>
-
         <hr>
         <p><em>This privacy policy applies only to the Little Explorer mobile application and not to any third-party applications or websites that may be linked from our app.</em></p>
     </div>
+
 </body>
 </html>
